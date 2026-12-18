@@ -6,6 +6,8 @@
   </picture>
 </h1>
 
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
+
 <p align="center">
   <a href="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml"><img src="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
@@ -21,6 +23,10 @@
 </p>
 
 Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.
+
+## 简体中文界面（社区汉化）
+
+本仓库是 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 的非官方社区汉化分支。macOS app 的界面提供 English 和 简体中文 两种语言，可在 **Settings → General → Interface language** 切换，立即生效并在下次启动时保留。默认英文；缺少译文的条目回退为英文。该设置只影响 app 自身的界面（菜单、设置、引导、气泡等），不影响语音识别语言（Settings → Voice → Speech to text），brains 生成的回复仍按其原文显示。
 
 ## Install
 
